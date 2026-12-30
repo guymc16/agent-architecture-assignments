@@ -1,0 +1,21 @@
+{
+  "run_id": "run_20261225_124620",
+  "status": "passed",
+  "stop_reason": "all_checks_passed",
+  "final_round": 2,
+  "last_passing_round": 2,
+  "rounds": 3,
+  "repair_rounds_used": 2,
+  "open_issues": [],
+  "last_review_completed": true,
+  "powerpoint_check": "done",
+  "agent_model": "gpt-5.4",
+  "agent_model_calls": 40,
+  "agent_tokens": {
+    "input": 1284183,
+    "output": 15599
+  },
+  "review_model": "gpt-5.4",
+  "review_calls": 2,
+  "minutes": 6.0
+}

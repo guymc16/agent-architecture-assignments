@@ -1,0 +1,14 @@
+{
+  "skill_files_read": [
+    "/skills/four-levels-he-deck/SKILL.md",
+    "/skills/four-levels-he-deck/references/writing.md",
+    "/skills/four-levels-he-deck/references/slide_types.md"
+  ],
+  "read_before_first_save": true,
+  "skill_version_in_outline": "1.6",
+  "structure_matches_skill_table": true,
+  "ids_s01_s24": true,
+  "all_code_ascii": true,
+  "no_long_dash_or_exclamation": true,
+  "rules_in_system_prompt": false
+}

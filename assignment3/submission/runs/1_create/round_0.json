@@ -1,0 +1,17 @@
+{
+  "round": 0,
+  "built": false,
+  "agent_error": null,
+  "deterministic": {
+    "passed": false,
+    "issues": [
+      {
+        "code": "no_deck",
+        "message": "הסבב הסתיים בלי מצגת. מתקנים את ה-outline ובונים"
+      }
+    ],
+    "powerpoint": "skipped"
+  },
+  "changed_since_previous": {},
+  "model_feedback": null
+}

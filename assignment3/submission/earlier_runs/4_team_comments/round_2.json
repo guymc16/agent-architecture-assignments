@@ -1,0 +1,33 @@
+{
+  "round": 2,
+  "built": true,
+  "agent_error": null,
+  "deterministic": {
+    "passed": true,
+    "issues": [],
+    "powerpoint": "done"
+  },
+  "changed_since_previous": {
+    "s23": [
+      "bullets"
+    ]
+  },
+  "model_feedback": [
+    {
+      "slide": "s05",
+      "slide_quote": "\"\"\"Look up a course in COURSE_DATA.\"\"\"",
+      "notes_quote": "\"\"\"Look up a course in the synthetic course catalog.\"\"\"",
+      "severity": "suggestion",
+      "problem": "ה-docstring בקוד שונה מזה שמופיע בהערות המקור, אף שהמקור מדגיש שזה חלק מהחוזה שהמודל רואה.",
+      "fix": "כדאי ליישר את ה-docstring לנוסח המקור: `Look up a course in the synthetic course catalog.`."
+    },
+    {
+      "slide": "s09",
+      "slide_quote": "\"עדיין אין גרף; אנחנו מפעילים את `lookup` ואת `format_answer` ישירות\"",
+      "notes_quote": "גרף לא חייב מודל. ב-Lab 2 הגרף הראשון רץ בלי LLM.",
+      "severity": "suggestion",
+      "problem": "הניסוח נכון אבל עלול להשתמע כאילו בלי גרף אין כאן עדיין תזמור, אף שהמקור מדגיש שגם גרף יכול לרוץ בלי מודל.",
+      "fix": "כדאי לחדד במשפט נוסף שהשקופית מבודדת את לוגיקת הצמתים, ובשקופית הבאה נראה את אותו רעיון בתוך `StateGraph` גם בלי מודל."
+    }
+  ]
+}

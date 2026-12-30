@@ -1,0 +1,25 @@
+{
+  "title": "ארבע רמות ההפשטה של LangChain",
+  "subtitle": "מעוזר קורס פשוט ועד סוכן שכותב מדריך לימוד",
+  "course": "מערכות בינה מלאכותית · ד\"ר פאול אברהמי",
+  "authors": "Or Levy, Guy Michaeli, Itay Eisner, Omer Benjo",
+  "language": "he",
+  "audience": "סטודנטים להנדסת AI שמכירים Python וקריאה בסיסית למודל, ועוד לא בנו סוכן",
+  "slide_count": 24,
+  "goals": [
+    "להסביר מה כל אחת מארבע הרמות נותנת, ומי מפעיל בה את הכלי",
+    "לקרוא דוגמת קוד קצרה בכל רמה ולצפות מראש את התוצאה",
+    "לבחור רמה לפי המשימה, ולדעת מה נשאר באחריות המפתח"
+  ],
+  "scenario": {
+    "name": "עוזר קורס",
+    "description": "עוזר שעונה על שאלות מתוך קטלוג קורסים מקומי ובדוי. ברמה הרביעית הוא כותב מדריך לימוד קצר לקובץ.",
+    "names": {"data": "COURSE_DATA", "tool": "course_lookup", "example_code": "AI101", "missing_code": "ZZ999"},
+    "catalog": {
+      "AI101": {"name": "AI Engineering", "prerequisite": "Python"},
+      "DB201": {"name": "Databases", "prerequisite": "SQL"}
+    }
+  },
+  "allowed_sources": "sources.json",
+  "source_notes": "source_notes.md"
+}

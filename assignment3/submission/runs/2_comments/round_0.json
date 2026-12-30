@@ -1,0 +1,80 @@
+{
+  "round": 0,
+  "built": true,
+  "agent_error": null,
+  "deterministic": {
+    "passed": true,
+    "issues": [],
+    "powerpoint": "done"
+  },
+  "changed_since_previous": {
+    "s01": [
+      "notes"
+    ],
+    "s02": [
+      "notes",
+      "bullets"
+    ],
+    "s03": [
+      "notes"
+    ],
+    "s04": [
+      "notes"
+    ],
+    "s07": [
+      "notes"
+    ],
+    "s08": [
+      "notes"
+    ],
+    "s11": [
+      "title",
+      "notes",
+      "developer_duty"
+    ],
+    "s12": [
+      "notes"
+    ],
+    "s13": [
+      "notes"
+    ],
+    "s15": [
+      "notes"
+    ],
+    "s18": [
+      "notes"
+    ],
+    "s19": [
+      "title",
+      "notes"
+    ],
+    "s20": [
+      "notes",
+      "bullets"
+    ],
+    "s21": [
+      "notes",
+      "bullets"
+    ],
+    "s22": [
+      "notes"
+    ],
+    "s23": [
+      "title",
+      "notes"
+    ],
+    "s24": [
+      "notes"
+    ]
+  },
+  "model_feedback": [
+    {
+      "slide": "s20",
+      "slide_quote": "יש עד שני סבבי תיקון; הסטטוס נקבע לפי הסבב האחרון: `passed`, `needs_review` או `failed`.",
+      "notes_quote": "סטטוס הריצה: `passed` אם הבדיקות עברו ואין הערה פתוחה, `needs_review` אם הקובץ תקין אבל נשארה הערה פתוחה או שהמשוב לא הושלם, `failed` אם הסבב האחרון לא עבר את הבדיקות.",
+      "severity": "must_fix",
+      "problem": "המשפט אומר שכל הסטטוסים נקבעים לפי הסבב האחרון בלבד, אבל במקור רק `failed` מוגדר כך במפורש ואילו `needs_review` תלוי גם בהערה פתוחה או במשוב שלא הושלם.",
+      "fix": "נסחו מחדש: `יש עד שני סבבי תיקון; בסוף נקבל passed אם הכול עבר ואין הערה פתוחה, needs_review אם הקובץ תקין אבל נשארה הערה פתוחה או שהמשוב לא הושלם, ו-failed אם הסבב האחרון לא עבר את הבדיקות.`"
+    }
+  ]
+}

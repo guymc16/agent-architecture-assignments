@@ -1,0 +1,33 @@
+{
+  "round": 1,
+  "built": true,
+  "agent_error": null,
+  "deterministic": {
+    "passed": false,
+    "issues": [
+      {
+        "code": "text_overflow",
+        "slide": "s23",
+        "message": "הטקסט ב-he:item3 צריך 48 נקודות גובה ויש 39. לקצר"
+      },
+      {
+        "code": "text_overflow",
+        "slide": "s23",
+        "message": "ב-PowerPoint הטקסט ב-he:item3 גבוה 48 נקודות ויש 39. לקצר"
+      }
+    ],
+    "powerpoint": "done"
+  },
+  "changed_since_previous": {
+    "s09": [
+      "title"
+    ],
+    "s13": [
+      "bullets"
+    ],
+    "s23": [
+      "bullets"
+    ]
+  },
+  "model_feedback": null
+}

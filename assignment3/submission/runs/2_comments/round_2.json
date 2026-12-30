@@ -1,0 +1,17 @@
+{
+  "round": 2,
+  "built": true,
+  "agent_error": null,
+  "deterministic": {
+    "passed": true,
+    "issues": [],
+    "powerpoint": "done"
+  },
+  "changed_since_previous": {
+    "s21": [
+      "notes",
+      "bullets"
+    ]
+  },
+  "model_feedback": []
+}

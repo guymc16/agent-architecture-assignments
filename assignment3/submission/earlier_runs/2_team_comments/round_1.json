@@ -1,0 +1,25 @@
+{
+  "round": 1,
+  "built": true,
+  "agent_error": null,
+  "deterministic": {
+    "passed": true,
+    "issues": [],
+    "powerpoint": "done"
+  },
+  "changed_since_previous": {
+    "s05": [
+      "bullets"
+    ]
+  },
+  "model_feedback": [
+    {
+      "slide": "s19",
+      "slide_quote": "[\"לבדוק prerequisite של AI101\", \"אבני בניין\", \"צריך רק כלי מקומי וסבב קצר\"]",
+      "notes_quote": "לשאלה קצרה עם כלי או שניים מספיק `create_agent`. Deep Agent מתאים למשימה רבת שלבים שיוצרת תוצרים. [lab4]",
+      "severity": "must_fix",
+      "problem": "הטבלה קובעת שרמת \"אבני בניין\" היא ההמלצה למשימה קצרה עם כלי אחד, אבל בהערות המקור ההמלצה המפורשת היא ש-`create_agent` מספיק למשימה כזאת.",
+      "fix": "החלף את ההמלצה בשורה הזאת ל-`create_agent`, או נסח מחדש ש\"אפשר גם\" אבני בניין אם רוצים שליטה ידנית מלאה במקום להציג זאת כהמלצה."
+    }
+  ]
+}

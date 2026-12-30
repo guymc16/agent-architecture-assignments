@@ -1,0 +1,24 @@
+{
+  "run_id": "run_20261225_153111",
+  "status": "passed",
+  "stop_reason": "all_checks_passed",
+  "final_round": 1,
+  "last_passing_round": 1,
+  "rounds": 2,
+  "repair_rounds_used": 1,
+  "open_issues": [],
+  "last_review_completed": true,
+  "unverified_comments": [
+    "s20: המשפט בשקופית תקין טכנית, אבל חסר בו \"ואז\" ולכן הוא פחות צמוד לניסוח המקור."
+  ],
+  "powerpoint_check": "done",
+  "agent_model": "gpt-5.4",
+  "agent_model_calls": 14,
+  "agent_tokens": {
+    "input": 306277,
+    "output": 1704
+  },
+  "review_model": "gpt-5.4",
+  "review_calls": 2,
+  "minutes": 1.7
+}

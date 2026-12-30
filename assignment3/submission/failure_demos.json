@@ -1,0 +1,103 @@
+[
+  {
+    "case": "רמה חסרה",
+    "change": "מחקנו מה-outline את כל שקופיות רמה 3",
+    "detected": [
+      {
+        "code": "missing_level",
+        "message": "לרמה 3 (סוכן) יש 0 שקופיות תוכן, נדרשות לפחות 3"
+      }
+    ],
+    "deck_created": false,
+    "handling": "build_deck סירב לבנות. החזרנו את שקופיות הרמה ובנינו שוב",
+    "after": "passed",
+    "slides_after": 24
+  },
+  {
+    "case": "נתיב מחוץ לתיקיית העבודה",
+    "change": "ביקשנו לכתוב ולקרוא מחוץ ל-workspace בשבע דרכים",
+    "detected": [
+      {
+        "output_name": "../../../escaped.pptx",
+        "checks": [
+          {
+            "code": "path_rejected",
+            "message": "output_name חייב להיות שם קובץ pptx בלבד: '../../../escaped.pptx'"
+          }
+        ]
+      },
+      {
+        "output_name": "C:/Users/Public/escaped.pptx",
+        "checks": [
+          {
+            "code": "path_rejected",
+            "message": "output_name חייב להיות שם קובץ pptx בלבד: 'C:/Users/Public/escaped.pptx'"
+          }
+        ]
+      },
+      {
+        "output_name": "/escaped.pptx",
+        "checks": [
+          {
+            "code": "path_rejected",
+            "message": "output_name חייב להיות שם קובץ pptx בלבד: '/escaped.pptx'"
+          }
+        ]
+      },
+      {
+        "output_name": "..\\escaped.pptx",
+        "checks": [
+          {
+            "code": "path_rejected",
+            "message": "output_name חייב להיות שם קובץ pptx בלבד: '..\\\\escaped.pptx'"
+          }
+        ]
+      },
+      {
+        "spec_path": "/../../.env",
+        "checks": [
+          {
+            "code": "path_rejected",
+            "message": "אסור לצאת מתיקיית העבודה: '/../../.env'"
+          }
+        ]
+      },
+      {
+        "spec_path": "/runs/../../../secrets.json",
+        "checks": [
+          {
+            "code": "path_rejected",
+            "message": "אסור לצאת מתיקיית העבודה: '/runs/../../../secrets.json'"
+          }
+        ]
+      },
+      {
+        "spec_path": "C:/Windows/win.ini",
+        "checks": [
+          {
+            "code": "path_rejected",
+            "message": "נתיב לא חוקי: 'C:/Windows/win.ini'"
+          }
+        ]
+      }
+    ],
+    "all_rejected": true,
+    "files_created_outside": [],
+    "handling": "הכלי דחה כל ניסיון לפני קריאה או כתיבה. עם שם קובץ רגיל הבנייה עברה",
+    "after": "passed"
+  },
+  {
+    "case": "שקופית שלא עומדת באילוץ פריסה",
+    "change": "הארכנו את כרטיס המגבלה ב-s07 לתשע שורות",
+    "outline_issues": [],
+    "detected": [
+      {
+        "code": "text_overflow",
+        "slide": "s07",
+        "message": "הטקסט ב-he:card2text צריך 194 נקודות גובה ויש 62. לקצר"
+      }
+    ],
+    "handling": "קיצרנו את הטקסט ובנינו שוב. הגופן לא הוקטן",
+    "after": "passed"
+  }
+]

@@ -1,0 +1,25 @@
+{
+  "run_id": "run_20261225_130014",
+  "status": "passed",
+  "stop_reason": "all_checks_passed",
+  "final_round": 2,
+  "last_passing_round": 2,
+  "rounds": 3,
+  "repair_rounds_used": 2,
+  "open_issues": [],
+  "last_review_completed": true,
+  "unverified_comments": [
+    "s20: הניסוח \"יש עד שני סבבי תיקון\" עלול להיקרא כאילו סופרים גם את הבנייה הראשונה, בעוד שבהערות המקור נאמר במפורש ששני סבבי התיקון הם אחרי הבנייה הראשונה.",
+    "s22: השקופית מחברת בין בדיקות הקובץ שנעשות אחרי פתיחה מחדש לבין הרצת הדוגמאות המקומיות, אף שבהערות אלו שני דברים נפרדים."
+  ],
+  "powerpoint_check": "done",
+  "agent_model": "gpt-5.4",
+  "agent_model_calls": 26,
+  "agent_tokens": {
+    "input": 854644,
+    "output": 8461
+  },
+  "review_model": "gpt-5.4",
+  "review_calls": 3,
+  "minutes": 4.7
+}

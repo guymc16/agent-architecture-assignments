@@ -1,0 +1,26 @@
+{
+  "round": 1,
+  "built": true,
+  "agent_error": null,
+  "deterministic": {
+    "passed": true,
+    "issues": [],
+    "powerpoint": "done"
+  },
+  "changed_since_previous": {
+    "s20": [
+      "notes",
+      "bullets"
+    ]
+  },
+  "model_feedback": [
+    {
+      "slide": "s21",
+      "slide_quote": "\"`fleet-slide` נבנה לשקופית אחת, ואילו כאן צריך מבנה קבוע של 24 שקופיות, כללי כתיבה בעברית וקוד, וגם טבלת תיקון כשלים.\"",
+      "notes_quote": "\"ה-Skill המקורי `fleet-slide` מגדיר תוצר של שקופית אחת בלבד, ולכן כתבנו Skill חדש.\"",
+      "severity": "must_fix",
+      "problem": "הטענה על \"מבנה קבוע של 24 שקופיות\" ו\"טבלת תיקון כשלים\" אינה נתמכת בהערות המקור ומציגה נימוק נוסף שלא מופיע בהן.",
+      "fix": "השאר רק את הטענה הנתמכת, למשל: \"`fleet-slide` מגדיר תוצר של שקופית אחת בלבד, ולכן נדרש Skill חדש למצגת הזאת\"."
+    }
+  ]
+}

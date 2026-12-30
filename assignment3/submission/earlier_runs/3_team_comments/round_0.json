@@ -1,0 +1,31 @@
+{
+  "round": 0,
+  "built": true,
+  "agent_error": null,
+  "deterministic": {
+    "passed": true,
+    "issues": [],
+    "powerpoint": "done"
+  },
+  "changed_since_previous": {
+    "s07": [
+      "developer_duty"
+    ],
+    "s11": [
+      "developer_duty"
+    ],
+    "s19": [
+      "table"
+    ]
+  },
+  "model_feedback": [
+    {
+      "slide": "s21",
+      "slide_quote": "`fleet-slide` מגדיר תוצר של שקופית אחת בלבד, ולכן לא התאים למצגת מלאה",
+      "notes_quote": "ה-Skill המקורי `fleet-slide` מגדיר תוצר של שקופית אחת בלבד, ולכן כתבנו Skill חדש.",
+      "severity": "suggestion",
+      "problem": "הניסוח נכון טכנית אבל מחליש את הסיבה המקורית, שהיא שכתבו Skill חדש ולא רק ש־`fleet-slide` \"לא התאים\".",
+      "fix": "עדיף לנסח: \"`fleet-slide` מגדיר תוצר של שקופית אחת בלבד, ולכן כתבנו Skill חדש למצגת מלאה\"."
+    }
+  ]
+}

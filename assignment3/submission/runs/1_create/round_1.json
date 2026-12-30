@@ -1,0 +1,21 @@
+{
+  "round": 1,
+  "built": true,
+  "agent_error": null,
+  "deterministic": {
+    "passed": true,
+    "issues": [],
+    "powerpoint": "done"
+  },
+  "changed_since_previous": {},
+  "model_feedback": [
+    {
+      "slide": "s09",
+      "slide_quote": "def lookup(state: LookupState) -> dict:\n    result = course_lookup.invoke({\"code\": state[\"course_code\"]})\n    return {\"facts\": result}",
+      "notes_quote": "def lookup(state: LookupState) -> dict:\n    return {\"facts\": COURSE_DATA.get(state[\"course_code\"], {})}",
+      "severity": "must_fix",
+      "problem": "הקוד בשקופית משנה את המימוש של `lookup` ביחס לדוגמת רמה 2 בהערות המקור, ולכן הוא כבר לא מדגים את הגרף המקומי כפי שתואר שם.",
+      "fix": "החלף את המימוש ל-`return {\"facts\": COURSE_DATA.get(state[\"course_code\"], {})}` כדי להתאים לדוגמה המקורית של רמה 2."
+    }
+  ]
+}

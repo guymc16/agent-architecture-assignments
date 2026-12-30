@@ -1,0 +1,26 @@
+[
+  {
+    "slide": "s06",
+    "title": "סבב ידני מלא מחזיר תשובה על AI101",
+    "model": "gpt-5.4",
+    "ran": true,
+    "real_output": "The prerequisite for AI101 is Python.",
+    "output_on_slide": "The prerequisite for AI101 is Python."
+  },
+  {
+    "slide": "s13",
+    "title": "אותו `thread_id` שומר את ההקשר בין שתי שאלות",
+    "model": "gpt-5.4",
+    "ran": true,
+    "real_output": "The prerequisite for AI101 is Python.\nYou asked about AI101.",
+    "output_on_slide": "The prerequisite for AI101 is Python.\nYou asked about AI101."
+  },
+  {
+    "slide": "s16",
+    "title": "הסוכן ברמה 4 כותב קובץ מדריך ל-AI101",
+    "model": "gpt-5.4",
+    "ran": true,
+    "real_output": "True",
+    "output_on_slide": "True"
+  }
+]

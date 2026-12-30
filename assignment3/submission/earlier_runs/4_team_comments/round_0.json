@@ -1,0 +1,50 @@
+{
+  "round": 0,
+  "built": true,
+  "agent_error": null,
+  "deterministic": {
+    "passed": true,
+    "issues": [],
+    "powerpoint": "done"
+  },
+  "changed_since_previous": {
+    "s08": [
+      "steps",
+      "branch"
+    ],
+    "s12": [
+      "steps",
+      "branch"
+    ],
+    "s20": [
+      "steps",
+      "branch"
+    ]
+  },
+  "model_feedback": [
+    {
+      "slide": "s09",
+      "slide_quote": "שני צמתים יכולים לעבוד גם לפני שיש גרף",
+      "notes_quote": "",
+      "severity": "must_fix",
+      "problem": "הכותרת שוברת את המשמעות הטבעית בעברית, כי צמתים לא \"עובדים\" לפני שיש גרף אלא הפונקציות שלהם ניתנות להפעלה גם בלי הגרף.",
+      "fix": "שנה לכותרת טבעית ומדויקת כמו \"אפשר להפעיל את פונקציות הצמתים גם בלי גרף\"."
+    },
+    {
+      "slide": "s13",
+      "slide_quote": "`config` נשמר זהה בשתי הקריאות כדי לאסוף היסטוריה לאותה שיחה",
+      "notes_quote": "זיכרון: `checkpointer=InMemorySaver()` ובכל קריאה `{\"configurable\": {\"thread_id\": \"...\"}}`. הזיכרון נעלם כשהתהליך נסגר.",
+      "severity": "must_fix",
+      "problem": "הניסוח מייחס את שמירת ההיסטוריה ל-`config` כולו, בעוד שלפי ההערות המזהה הקובע הוא `thread_id` יחד עם `checkpointer`.",
+      "fix": "נסח מחדש למשל: \"אותו `thread_id` עם `checkpointer` זהה משייך את שתי הקריאות לאותה שיחה\"."
+    },
+    {
+      "slide": "s23",
+      "slide_quote": "`create_agent` חוסך את לולאת המודל-כלים ומוסיף זיכרון נוח",
+      "notes_quote": "זיכרון: `checkpointer=InMemorySaver()` ובכל קריאה `{\"configurable\": {\"thread_id\": \"...\"}}`. הזיכרון נעלם כשהתהליך נסגר.",
+      "severity": "must_fix",
+      "problem": "המשפט אומר כאילו `create_agent` עצמו מוסיף זיכרון, אבל לפי המקור זיכרון קיים רק אם מוסיפים `checkpointer` ומעבירים `thread_id`.",
+      "fix": "שנה ל-\"`create_agent` חוסך את לולאת המודל-כלים, ויכול להוסיף זיכרון כשמגדירים `checkpointer` ו-`thread_id`\"."
+    }
+  ]
+}

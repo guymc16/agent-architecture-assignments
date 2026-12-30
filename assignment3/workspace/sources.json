@@ -1,0 +1,101 @@
+[
+  {
+    "id": "lecture5",
+    "title": "הרצאה 5: בניית סוכנים עם LangChain ו-LangGraph (מצגת באתר הקורס)",
+    "url": null,
+    "type": "הרצאה",
+    "checked": "2026-12-25",
+    "location": "מצגת ההרצאה באתר הקורס, שקפים 3-4, 7-26, 35, 58-65"
+  },
+  {
+    "id": "lab1",
+    "title": "Lab 1: Abstraction levels and building blocks",
+    "url": "https://github.com/ed-donner/agents/blob/f940128bf4bd671159a85ff9cdecb18faebbe300/4_langchain_langgraph/1_lab1.ipynb",
+    "type": "מעבדת קורס",
+    "checked": "2026-12-25"
+  },
+  {
+    "id": "lab2",
+    "title": "Lab 2: LangGraph, the orchestration layer",
+    "url": "https://github.com/ed-donner/agents/blob/f940128bf4bd671159a85ff9cdecb18faebbe300/4_langchain_langgraph/2_lab2.ipynb",
+    "type": "מעבדת קורס",
+    "checked": "2026-12-25"
+  },
+  {
+    "id": "lab3",
+    "title": "Lab 3: create_agent, the agent layer",
+    "url": "https://github.com/ed-donner/agents/blob/f940128bf4bd671159a85ff9cdecb18faebbe300/4_langchain_langgraph/3_lab3.ipynb",
+    "type": "מעבדת קורס",
+    "checked": "2026-12-25"
+  },
+  {
+    "id": "lab4",
+    "title": "Lab 4: Deep Agents, the top layer",
+    "url": "https://github.com/ed-donner/agents/blob/f940128bf4bd671159a85ff9cdecb18faebbe300/4_langchain_langgraph/4_lab4.ipynb",
+    "type": "מעבדת קורס",
+    "checked": "2026-12-25"
+  },
+  {
+    "id": "slide-kit",
+    "title": "slide_kit.py, המחולל המקורי",
+    "url": "https://github.com/ed-donner/agents/blob/f940128bf4bd671159a85ff9cdecb18faebbe300/4_langchain_langgraph/slide_kit.py",
+    "type": "קוד קורס",
+    "checked": "2026-12-25"
+  },
+  {
+    "id": "fleet-skill",
+    "title": "fleet-slide, ה-Skill המקורי",
+    "url": "https://github.com/ed-donner/agents/blob/f940128bf4bd671159a85ff9cdecb18faebbe300/4_langchain_langgraph/sandbox/skills/fleet-slide/SKILL.md",
+    "type": "קוד קורס",
+    "checked": "2026-12-25"
+  },
+  {
+    "id": "docs-messages",
+    "title": "LangChain docs: Messages",
+    "url": "https://docs.langchain.com/oss/python/langchain/messages",
+    "type": "תיעוד רשמי",
+    "checked": "2026-12-25"
+  },
+  {
+    "id": "docs-tools",
+    "title": "LangChain docs: Tools",
+    "url": "https://docs.langchain.com/oss/python/langchain/tools",
+    "type": "תיעוד רשמי",
+    "checked": "2026-12-25"
+  },
+  {
+    "id": "docs-graph",
+    "title": "LangGraph docs: Graph API",
+    "url": "https://docs.langchain.com/oss/python/langgraph/graph-api",
+    "type": "תיעוד רשמי",
+    "checked": "2026-12-25"
+  },
+  {
+    "id": "docs-agents",
+    "title": "LangChain docs: Agents",
+    "url": "https://docs.langchain.com/oss/python/langchain/agents",
+    "type": "תיעוד רשמי",
+    "checked": "2026-12-25"
+  },
+  {
+    "id": "docs-skills",
+    "title": "Deep Agents docs: Skills",
+    "url": "https://docs.langchain.com/oss/python/deepagents/skills",
+    "type": "תיעוד רשמי",
+    "checked": "2026-12-25"
+  },
+  {
+    "id": "docs-backends",
+    "title": "Deep Agents docs: Backends",
+    "url": "https://docs.langchain.com/oss/python/deepagents/backends",
+    "type": "תיעוד רשמי",
+    "checked": "2026-12-25"
+  },
+  {
+    "id": "python-pptx",
+    "title": "python-pptx documentation",
+    "url": "https://python-pptx.readthedocs.io/en/latest/",
+    "type": "תיעוד רשמי",
+    "checked": "2026-12-25"
+  }
+]

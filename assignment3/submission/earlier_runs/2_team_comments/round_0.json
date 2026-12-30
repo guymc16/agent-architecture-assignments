@@ -1,0 +1,41 @@
+{
+  "round": 0,
+  "built": true,
+  "agent_error": null,
+  "deterministic": {
+    "passed": false,
+    "issues": [
+      {
+        "code": "text_overflow",
+        "slide": "s05",
+        "message": "הטקסט ב-he:bullets צריך 139 נקודות גובה ויש 133. לקצר"
+      }
+    ],
+    "powerpoint": "done"
+  },
+  "changed_since_previous": {
+    "s05": [
+      "title",
+      "notes",
+      "bullets"
+    ],
+    "s12": [
+      "title",
+      "notes",
+      "bullets"
+    ],
+    "s13": [
+      "bullets"
+    ],
+    "s18": [
+      "table"
+    ],
+    "s21": [
+      "bullets"
+    ],
+    "s22": [
+      "bullets"
+    ]
+  },
+  "model_feedback": null
+}
